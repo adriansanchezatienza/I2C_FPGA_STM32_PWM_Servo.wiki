@@ -1,6 +1,6 @@
 # Objetivos del proyecto.
 ## Implementación de protocolo de comunicación serie entre FPGA y microcontrolador STM.
-El proyecto centrará su funcionamiento en un mecanismo de balanceo, es decir, según una determinada inclinación de la MPU (gobernada por el micro) poder corregir esa inclinación moviendo un servo (gobernado por la FPGA). Por lo tanto, los objetivos de este proyecto serán: 
+El proyecto centrará su funcionamiento en un mecanismo de balanceo, es decir, según una determinada inclinación de la MPU (gobernada por el microcontrolador) poder corregir esa inclinación moviendo un servo (gobernado por la FPGA). Por lo tanto, los objetivos de este proyecto serán: 
 ***
 —> Comunicación de la placa Nexus 4DDR y STM32F407G mediante protocolo de comunicación I2C en la que la STM32 actuará como maestro iniciando y terminando toda comunicación y la Nexus como esclavo.
 ***
